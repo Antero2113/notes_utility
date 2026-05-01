@@ -1,8 +1,8 @@
 syntax = "proto3";
 
-package notes;
+package notes_utility;
 
-option go_package = "notes/proto;notespb";
+option go_package = "notes_utility/proto;notespb";
 
 service NotesService {
   rpc Add(AddRequest) returns (AddResponse);
