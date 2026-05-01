@@ -6,7 +6,6 @@ Go утилита с 3 режимами работы (сервер, клиент
 * Go 1.22+
 * protoc
 
----
 
 ## Установка плагинов
 
@@ -15,7 +14,6 @@ go install google.golang.org/protobuf/cmd/protoc-gen-go@latest
 go install google.golang.org/grpc/cmd/protoc-gen-go-grpc@latest
 ```
 
----
 
 ## Генерация protobuf
 
@@ -28,7 +26,6 @@ protoc \
   proto/notes.proto
 ```
 
----
 
 ## Установка зависимостей
 
@@ -36,7 +33,6 @@ protoc \
 go mod tidy
 ```
 
----
 
 ## Запуск сервера
 
@@ -44,7 +40,6 @@ go mod tidy
 go run cmd/notes/main.go --mode server
 ```
 
----
 
 ## Работа через клиент (gRPC)
 
@@ -60,7 +55,6 @@ go run cmd/notes/main.go add "купить молоко"
 go run cmd/notes/main.go list
 ```
 
----
 
 ## Локальный режим (JSON)
 
@@ -76,7 +70,6 @@ go run cmd/notes/main.go --mode local add "локальная заметка"
 go run cmd/notes/main.go --mode local list
 ```
 
----
 
 ## Параметры
 
